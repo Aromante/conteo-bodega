@@ -1,0 +1,38 @@
+name = "conteo-inventario"
+main = "src/index.ts"
+compatibility_date = "2024-10-01"
+
+[vars]
+# Variables por defecto para desarrollo local (wrangler dev)
+SUPABASE_URL = "https://bszfkudigjiqddliicri.supabase.co"
+CORS_ORIGIN = "*"
+# Odoo (dev)
+ODOO_URL = "https://aromantemx.odoo.com"
+ODOO_DB = "aromante-aromante-master-20090002"
+# UID y API KEY son secrets (defínelos con `wrangler secret put`)
+# ODOO_UID (secret), ODOO_API_KEY (secret)
+ODOO_LOCATION_ID = 8
+# Categorías incluidas (desde ODOO-MAPPING.md)
+INCLUDE_CATEGORY_IDS = "8,7,6,5,9,2"
+REFRESH_MAX_AGE_MIN = 15
+APPLY_DRIFT_TOLERANCE = 0
+APPLY_REQUIRE_NO_DRIFT = 0
+
+[env.production]
+name = "conteo-inventario"
+
+[env.production.vars]
+# Variables de producción para mantener el entorno en sync con Cloudflare
+SUPABASE_URL = "https://bszfkudigjiqddliicri.supabase.co"
+CORS_ORIGIN = "*"
+# Odoo (prod)
+ODOO_URL = "https://aromantemx.odoo.com"
+ODOO_DB = "aromante-aromante-master-20090002"
+ODOO_LOCATION_ID = 8
+INCLUDE_CATEGORY_IDS = "8,7,6,5,9,2"
+REFRESH_MAX_AGE_MIN = 15
+APPLY_DRIFT_TOLERANCE = 0
+APPLY_REQUIRE_NO_DRIFT = 0
+
+[triggers]
+crons = ["0 * * * *"]

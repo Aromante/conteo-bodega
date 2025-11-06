@@ -1,0 +1,15 @@
+## Example local dev variables for wrangler dev
+# Copy to .dev.vars and replace placeholders for local-only usage.
+# Production secrets must be set with `wrangler secret put`.
+
+SUPABASE_URL=https://<your-project>.supabase.co
+SUPABASE_SERVICE_ROLE=
+CORS_ORIGIN=*
+ODOO_URL=https://<your-odoo>.odoo.com
+ODOO_DB=<your-odoo-db>
+ODOO_UID=
+ODOO_API_KEY=
+ODOO_LOCATION_ID=8
+# From ODOO-MAPPING.md categories: 8,7,6,5,9,2
+INCLUDE_CATEGORY_IDS=8,7,6,5,9,2
+

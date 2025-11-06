@@ -1,0 +1,13 @@
+{
+  "name": "conteo-inventario",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler publish"
+  },
+  "devDependencies": {
+    "wrangler": "^3.83.0"
+  }
+}
